@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>ANDY</title>
+    <meta charset="UTF-8" />
+    <meta name="format-detection" content="telephone=no" />
+    <style>
+      body {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.2s ease 0.2s, visibility 0.2s ease 0.2s;
+      }
+
+      .loaded body {
+        opacity: 1;
+        visibility: visible;
+      }
+    </style>
+    <link rel="stylesheet" href="css/style.min.css?_v=20241007112401" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="menu-open-bg"></div>
+      <header class="header">
+        <div class="header__container">
+          <a href="../" class="header__logo"
+            ><img src="img/logo.png" alt="Logo" /><span>Andy</span>
+          </a>
+          <div class="header__menu menu">
+            <button type="button" class="menu__icon icon-menu">
+              <span></span>
+            </button>
+            <nav class="menu__body">
+              <ul class="menu__list">
+                <li class="menu__item">
+                  <a
+                    href="#"
+                    data-goto=".about"
+                    data-goto-top="40"
+                    class="menu__link"
+                    >About</a
+                  >
+                </li>
+                <li class="menu__item">/</li>
+                <li class="menu__item">
+                  <a
+                    href="#"
+                    class="menu__link"
+                    data-goto=".how"
+                    data-goto-top="40"
+                    >How to buy</a
+                  >
+                </li>
+                <li class="menu__item">/</li>
+                <li class="menu__item">
+                  <a
+                    href="#"
+                    class="menu__link"
+                    data-goto=".tokenomics"
+                    data-goto-top="40"
+                    >Tokenomics</a
+                  >
+                </li>
+                <li class="menu__item">/</li>
+                <li class="menu__item">
+                  <a
+                    href="#"
+                    data-goto=".join"
+                    data-goto-top="40"
+                    class="menu__link"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <a href="#" class="header__button" data-da=".menu__body, 991.98"
+            >Buy Now</a
+          >
+        </div>
+      </header>
+
+      <main class="page">
+        <section class="page__hero hero">
+          <div class="hero__bg">
+            <img src="img/hero/heroBG.png" alt="Image" />
+          </div>
+          <div class="hero__container">
+            <div class="hero__content">
+              <h1 class="hero__title">
+                <img src="img/hero/heroTitle.png" alt="Andy" />
+              </h1>
+              <div class="hero__actions">
+                <a href="#" class="hero__button">
+                  <span>Buy</span>
+                </a>
+                <div class="hero__social">
+                  <a target="_blank" href="#" class="hero__social-item">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="40"
+                      height="36"
+                      viewBox="0 0 40 36"
+                      fill="none"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M35.8567 1.11964C36.3485 0.910374 36.8868 0.838201 37.4156 0.910628C37.9443 0.983055 38.4442 1.19744 38.8632 1.53146C39.2822 1.86548 39.605 2.30693 39.798 2.80986C39.9909 3.31279 40.047 3.85881 39.9604 4.3911L35.4467 32.0698C35.0089 34.7396 32.1112 36.2707 29.6891 34.9408C27.6631 33.8282 24.654 32.114 21.9474 30.3254C20.5941 29.4301 16.4485 26.563 16.958 24.5229C17.3959 22.7785 24.3615 16.2235 28.3418 12.3263C29.9041 10.7952 29.1916 9.91194 27.3467 11.3203C22.7653 14.8171 15.4097 20.1348 12.9777 21.6317C10.8323 22.9515 9.7138 23.1769 8.3764 22.9515C5.93646 22.5411 3.67363 21.9053 1.82675 21.1307C-0.66892 20.0845 -0.54752 16.6158 1.82476 15.6058L35.8567 1.11964Z"
+                        fill="black"
+                      />
+                    </svg>
+                  </a>
+                  <a target="_blank" href="#" class="hero__social-item">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="52"
+                      height="47"
+                      viewBox="0 0 52 47"
+                      fill="none"
+                    >
+                      <path
+                        d="M31.3482 2.00752L37.2777 0.0495388L29.2127 19.1349L51.106 34.2479L39.173 38.1883L25.7924 29.0544L19.132 44.806L13.1993 46.7651L21.8261 26.3506L0.894087 12.0656L13.1301 8.02512L25.2662 16.4049L31.3482 2.00752ZM39.6384 34.0997L42.9238 33.0148L12.4547 11.9758L8.92921 13.1399L39.6384 34.0997Z"
+                        fill="black"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="hero__image">
+              <img src="img/hero/hero.png" alt="Image" />
+            </div>
+          </div>
+        </section>
+        <div class="page__partners partners">
+          <div class="partners__line">
+            <div class="partners__row">
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/01.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/02.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/03.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/04.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/01.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/02.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/03.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/04.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/01.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/02.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/03.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/04.png" alt="Image" />
+              </a>
+            </div>
+            <div class="partners__row">
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/01.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/02.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/03.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/04.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/01.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/02.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/03.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/04.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/01.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/02.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/03.png" alt="Image" />
+              </a>
+              <a target="_blank" href="#" class="partners__item">
+                <img src="img/partners/04.png" alt="Image" />
+              </a>
+            </div>
+          </div>
+        </div>
+        <section class="page__about about" data-watch="navigator">
+          <div class="about__container">
+            <div class="about__header">
+              <h2 class="about__title">About Andy</h2>
+              <span>U0_0U</span>
+            </div>
+            <div class="about__body">
+              <div class="about__text">
+                <p>If you haven't heard</p>
+                <p>about Andy yet,</p>
+                <p>where ya been? Andy</p>
+                <p>isn't just <span class="d1">your</span></p>
+                <p>average meme, he's a living <span class="d2">icon</span></p>
+              </div>
+              <div
+                class="about__image"
+                data-watch-threshold="0.4"
+                data-watch-once
+                data-watch
+              >
+                <img src="img/about/about.png" alt="Image" />
+              </div>
+            </div>
+            <div
+              class="about__bottom"
+              data-watch-threshold="0.8"
+              data-watch-once
+              data-watch
+            >
+              <div class="about__columns">
+                <div
+                  class="about__column"
+                  data-watch-threshold="0.6"
+                  data-watch-once
+                  data-watch
+                >
+                  Andy's 0x68 contract address is only one step away from his
+                  friend Pepe, who starts with 0x69!
+                </div>
+                <div
+                  class="about__column"
+                  data-watch-threshold="0.6"
+                  data-watch-once
+                  data-watch
+                >
+                  Join Andy, a member of the famous Boy's Club, in a world of
+                  memes, friends, and high-fiving like champs! The Andy
+                  community is growing every day, come join the fun.
+                </div>
+              </div>
+              <a
+                href="#"
+                class="about__button"
+                data-watch-threshold="1"
+                data-watch-once
+                data-watch
+              >
+                <span>Join Andy’s Community</span>
+              </a>
+            </div>
+          </div>
+        </section>
+        <section class="page__how how" data-watch="navigator">
+          <div class="how__container">
+            <div class="how__header">
+              <div
+                class="how__title"
+                data-watch-threshold="0.5"
+                data-watch-once
+                data-watch
+              >
+                How to Buy
+              </div>
+              <div class="how__ca">
+                <span><span>0x68</span> Gang</span>
+                <button class="copy-ca-btn">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="33"
+                    viewBox="0 0 32 33"
+                    fill="none"
+                  >
+                    <path
+                      d="M28 12.4958C27.9861 12.3733 27.9593 12.2526 27.92 12.1358V12.0158C27.8559 11.8787 27.7704 11.7527 27.6667 11.6424L19.6667 3.64243C19.5564 3.53872 19.4304 3.45321 19.2933 3.3891C19.2535 3.38345 19.2131 3.38345 19.1733 3.3891C19.0379 3.31142 18.8883 3.26156 18.7333 3.24243H13.3333C12.2725 3.24243 11.2551 3.66386 10.5049 4.414C9.75476 5.16415 9.33333 6.18157 9.33333 7.24243V8.57576H8C6.93913 8.57576 5.92172 8.99719 5.17157 9.74734C4.42143 10.4975 4 11.5149 4 12.5758V25.9091C4 26.97 4.42143 27.9874 5.17157 28.7375C5.92172 29.4877 6.93913 29.9091 8 29.9091H18.6667C19.7275 29.9091 20.7449 29.4877 21.4951 28.7375C22.2452 27.9874 22.6667 26.97 22.6667 25.9091V24.5758H24C25.0609 24.5758 26.0783 24.1543 26.8284 23.4042C27.5786 22.654 28 21.6366 28 20.5758V12.5758V12.4958ZM20 7.7891L23.4533 11.2424H21.3333C20.9797 11.2424 20.6406 11.102 20.3905 10.8519C20.1405 10.6019 20 10.2627 20 9.9091V7.7891ZM20 25.9091C20 26.2627 19.8595 26.6019 19.6095 26.8519C19.3594 27.102 19.0203 27.2424 18.6667 27.2424H8C7.64638 27.2424 7.30724 27.102 7.05719 26.8519C6.80714 26.6019 6.66667 26.2627 6.66667 25.9091V12.5758C6.66667 12.2221 6.80714 11.883 7.05719 11.633C7.30724 11.3829 7.64638 11.2424 8 11.2424H9.33333V20.5758C9.33333 21.6366 9.75476 22.654 10.5049 23.4042C11.2551 24.1543 12.2725 24.5758 13.3333 24.5758H20V25.9091ZM25.3333 20.5758C25.3333 20.9294 25.1929 21.2685 24.9428 21.5186C24.6928 21.7686 24.3536 21.9091 24 21.9091H13.3333C12.9797 21.9091 12.6406 21.7686 12.3905 21.5186C12.1405 21.2685 12 20.9294 12 20.5758V7.24243C12 6.88881 12.1405 6.54967 12.3905 6.29962C12.6406 6.04957 12.9797 5.9091 13.3333 5.9091H17.3333V9.9091C17.3333 10.97 17.7548 11.9874 18.5049 12.7375C19.2551 13.4877 20.2725 13.9091 21.3333 13.9091H25.3333V20.5758Z"
+                      fill="white"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="how__sliders">
+              <div class="how__slider-main swiper">
+                <div class="how__wrapper-main swiper-wrapper">
+                  <div class="how__slide-main swiper-slide swiper-slide-main">
+                    <h3 class="swiper-slide-main__title">
+                      <span>Create a Wallet</span>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="59"
+                        height="72"
+                        viewBox="0 0 59 72"
+                        fill="none"
+                      >
+                        <path
+                          d="M11.8159 29.482C21.9579 22.2946 31.5773 14.4988 41.5616 7.12035C41.6045 7.08866 43.1325 5.60865 42.8311 6.73578C42.2569 8.88298 41.2909 10.8436 40.7608 13.0474C36.8323 29.3803 33.5942 45.8886 29.4846 62.1776"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M6.41495 65.2302C20.5898 65.2387 34.7472 65.5298 48.919 65.7718"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </h3>
+                    <p class="swiper-slide-main__text">
+                      Download Phantom or your wallet of choice from the app
+                      store or google play store for free. Desktop users,
+                      download the google chrome extension by going to phantom
+                      app
+                    </p>
+                  </div>
+                  <div class="how__slide-main swiper-slide swiper-slide-main">
+                    <h3 class="swiper-slide-main__title">
+                      <span>Create a Wallet</span>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="59"
+                        height="72"
+                        viewBox="0 0 59 72"
+                        fill="none"
+                      >
+                        <path
+                          d="M11.8159 29.482C21.9579 22.2946 31.5773 14.4988 41.5616 7.12035C41.6045 7.08866 43.1325 5.60865 42.8311 6.73578C42.2569 8.88298 41.2909 10.8436 40.7608 13.0474C36.8323 29.3803 33.5942 45.8886 29.4846 62.1776"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M6.41495 65.2302C20.5898 65.2387 34.7472 65.5298 48.919 65.7718"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </h3>
+                    <p class="swiper-slide-main__text">
+                      Download Phantom or your wallet of choice from the app
+                      store or google play store for free. Desktop users,
+                      download the google chrome extension by going
+                    </p>
+                  </div>
+                  <div class="how__slide-main swiper-slide swiper-slide-main">
+                    <h3 class="swiper-slide-main__title">
+                      <span>Create a Wallet</span>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="59"
+                        height="72"
+                        viewBox="0 0 59 72"
+                        fill="none"
+                      >
+                        <path
+                          d="M11.8159 29.482C21.9579 22.2946 31.5773 14.4988 41.5616 7.12035C41.6045 7.08866 43.1325 5.60865 42.8311 6.73578C42.2569 8.88298 41.2909 10.8436 40.7608 13.0474C36.8323 29.3803 33.5942 45.8886 29.4846 62.1776"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M6.41495 65.2302C20.5898 65.2387 34.7472 65.5298 48.919 65.7718"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </h3>
+                    <p class="swiper-slide-main__text">
+                      Download Phantom or your wallet of choice from the app
+                      store or google play Phantom or your wallet of choice from
+                      the app store or google play
+                    </p>
+                  </div>
+                  <div class="how__slide-main swiper-slide swiper-slide-main">
+                    <h3 class="swiper-slide-main__title">
+                      <span>Create a Wallet</span>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="59"
+                        height="72"
+                        viewBox="0 0 59 72"
+                        fill="none"
+                      >
+                        <path
+                          d="M11.8159 29.482C21.9579 22.2946 31.5773 14.4988 41.5616 7.12035C41.6045 7.08866 43.1325 5.60865 42.8311 6.73578C42.2569 8.88298 41.2909 10.8436 40.7608 13.0474C36.8323 29.3803 33.5942 45.8886 29.4846 62.1776"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                        <path
+                          d="M6.41495 65.2302C20.5898 65.2387 34.7472 65.5298 48.919 65.7718"
+                          stroke="#FFDC00"
+                          stroke-width="12"
+                          stroke-linecap="round"
+                        />
+                      </svg>
+                    </h3>
+                    <p class="swiper-slide-main__text">
+                      Download Phantom or your wallet of choice from the app
+                      store or google play Phantom or your wallet of choice from
+                      the app store or google play google play
+                    </p>
+                  </div>
+                </div>
+                <div class="how__nav-main-box">
+                  <button
+                    type="button"
+                    class="how__swiper-button-prev swiper-button-prev"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 32 32"
+                      fill="none"
+                    >
+                      <path
+                        d="M15.25 7L6.25 16L15.25 25M7.5 16L25.75 16"
+                        stroke="#FFDC00"
+                        stroke-width="3"
+                        stroke-miterlimit="10"
+                        stroke-linecap="square"
+                      />
+                    </svg>
+                  </button>
+                  <div class="how__swiper-pagination swiper-pagination"></div>
+                  <button
+                    type="button"
+                    class="how__swiper-button-next swiper-button-next"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="32"
+                      height="32"
+                      viewBox="0 0 32 32"
+                      fill="none"
+                    >
+                      <path
+                        d="M16.75 7L25.75 16L16.75 25M24.5 16L6.25 16"
+                        stroke="black"
+                        stroke-width="3"
+                        stroke-miterlimit="10"
+                        stroke-linecap="square"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="how__slider-image swiper">
+                <div class="how__wrapper-image swiper-wrapper">
+                  <div class="how__slide-image swiper-slide swiper-slide-image">
+                    <img src="img/how/01.png" alt="Image" />
+                  </div>
+                  <div class="how__slide-image swiper-slide swiper-slide-image">
+                    <img src="img/how/02.png" alt="Image" />
+                  </div>
+                  <div class="how__slide-image swiper-slide swiper-slide-image">
+                    <img src="img/how/03.png" alt="Image" />
+                  </div>
+                  <div class="how__slide-image swiper-slide swiper-slide-image">
+                    <img src="img/how/04.png" alt="Image" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="page__tokenomics tokenomics" data-watch="navigator">
+          <div
+            class="tokenomics__container"
+            data-watch-threshold="0.4"
+            data-watch-once
+            data-watch
+          >
+            <h2
+              class="tokenomics__title"
+              data-watch-threshold="0.5"
+              data-watch-once
+              data-watch
+            >
+              <span>ANDY—</span>
+            </h2>
+            <div
+              class="tokenomics__body"
+              data-watch-threshold="0.3"
+              data-watch-once
+              data-watch
+            >
+              <div
+                class="tokenomics__image"
+                data-watch-threshold="0.4"
+                data-watch-once
+                data-watch
+              >
+                <img src="img/tokenomics/01.png" alt="Image" />
+              </div>
+              <div class="tokenomics__picture">
+                <img src="img/tokenomics/02.png" alt="Image" />
+              </div>
+              <div class="tokenomics__content content-tokenomics">
+                <div class="content-tokenomics__body">
+                  <div class="content-tokenomics__bg"></div>
+                  <div
+                    class="content-tokenomics__content"
+                    data-watch-threshold="0.4"
+                    data-watch-once
+                    data-watch
+                  >
+                    <h3 class="content-tokenomics__title-item">Tokenomics</h3>
+                    <div class="content-tokenomics__items">
+                      <div class="content-tokenomics__item">
+                        <span>LP</span>
+                        <span>Burnt</span>
+                      </div>
+                      <div class="content-tokenomics__item">
+                        <span>Token Supply</span>
+                        <span>10 Billion</span>
+                      </div>
+                      <div class="content-tokenomics__item">
+                        <span>Buy/Sell Tax</span>
+                        <span>0/0</span>
+                      </div>
+                    </div>
+                    <div class="content-tokenomics__code">
+                      <img src="img/tokenomics/01.svg" alt="Image" />
+                    </div>
+                    <div class="content-tokenomics__ca">
+                      <span>CA:</span>
+                      <span>H7bTHGb5Cvo5fGe5jBDNDPUv8KykQnzyZA3qZ8sH7yxw</span>
+                      <button class="copy-ca-btn">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="32"
+                          height="33"
+                          viewBox="0 0 32 33"
+                          fill="none"
+                        >
+                          <path
+                            d="M28 12.169C27.9861 12.0465 27.9593 11.9258 27.92 11.809V11.689C27.8559 11.5519 27.7704 11.4259 27.6667 11.3156L19.6667 3.31565C19.5564 3.21194 19.4304 3.12642 19.2933 3.06232C19.2535 3.05666 19.2131 3.05666 19.1733 3.06232C19.0379 2.98464 18.8883 2.93478 18.7333 2.91565H13.3333C12.2725 2.91565 11.2551 3.33708 10.5049 4.08722C9.75476 4.83737 9.33333 5.85478 9.33333 6.91565V8.24898H8C6.93913 8.24898 5.92172 8.67041 5.17157 9.42056C4.42143 10.1707 4 11.1881 4 12.249V25.5823C4 26.6432 4.42143 27.6606 5.17157 28.4107C5.92172 29.1609 6.93913 29.5823 8 29.5823H18.6667C19.7275 29.5823 20.7449 29.1609 21.4951 28.4107C22.2452 27.6606 22.6667 26.6432 22.6667 25.5823V24.249H24C25.0609 24.249 26.0783 23.8276 26.8284 23.0774C27.5786 22.3273 28 21.3098 28 20.249V12.249V12.169ZM20 7.46232L23.4533 10.9156H21.3333C20.9797 10.9156 20.6406 10.7752 20.3905 10.5251C20.1405 10.2751 20 9.93594 20 9.58232V7.46232ZM20 25.5823C20 25.9359 19.8595 26.2751 19.6095 26.5251C19.3594 26.7752 19.0203 26.9156 18.6667 26.9156H8C7.64638 26.9156 7.30724 26.7752 7.05719 26.5251C6.80714 26.2751 6.66667 25.9359 6.66667 25.5823V12.249C6.66667 11.8954 6.80714 11.5562 7.05719 11.3062C7.30724 11.0561 7.64638 10.9156 8 10.9156H9.33333V20.249C9.33333 21.3098 9.75476 22.3273 10.5049 23.0774C11.2551 23.8276 12.2725 24.249 13.3333 24.249H20V25.5823ZM25.3333 20.249C25.3333 20.6026 25.1929 20.9417 24.9428 21.1918C24.6928 21.4418 24.3536 21.5823 24 21.5823H13.3333C12.9797 21.5823 12.6406 21.4418 12.3905 21.1918C12.1405 20.9417 12 20.6026 12 20.249V6.91565C12 6.56203 12.1405 6.22289 12.3905 5.97284C12.6406 5.72279 12.9797 5.58232 13.3333 5.58232H17.3333V9.58232C17.3333 10.6432 17.7548 11.6606 18.5049 12.4107C19.2551 13.1609 20.2725 13.5823 21.3333 13.5823H25.3333V20.249Z"
+                            fill="#FFDC00"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <h2 class="content-tokenomics__title">
+                  <span>NOMICS<i></i> <i></i></span>
+                </h2>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="page__train train">
+          <div class="train__container">
+            <div class="train__top">
+              <span>:0–24 </span>
+              <img src="img/tr.svg" alt="Image" />
+            </div>
+            <div class="train__body">
+              <img src="img/train.png" alt="Image" />
+            </div>
+          </div>
+        </div>
+        <section class="page__join join" data-watch="navigator">
+          <div class="join__bg">
+            <img src="img/join/bg.jpg" alt="Image" />
+          </div>
+          <div class="join__container">
+            <div class="join__social">
+              <a target="_blank" href="#" class="join__social-item">
+                <span>Telegram</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="28"
+                  height="25"
+                  viewBox="0 0 28 25"
+                  fill="none"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M25.1219 0.664191C25.4636 0.518809 25.8376 0.468667 26.2049 0.518985C26.5723 0.569303 26.9195 0.718242 27.2106 0.950298C27.5017 1.18235 27.726 1.48905 27.86 1.83845C27.9941 2.18785 28.0331 2.5672 27.9729 2.937L24.8371 22.1664C24.5329 24.0212 22.5198 25.085 20.8371 24.161C19.4295 23.388 17.339 22.1971 15.4586 20.9545C14.5184 20.3325 11.6383 18.3406 11.9923 16.9233C12.2965 15.7114 17.1357 11.1574 19.901 8.44988C20.9864 7.38616 20.4914 6.77253 19.2097 7.75098C16.0269 10.1803 10.9166 13.8747 9.22701 14.9147C7.73652 15.8316 6.95947 15.9882 6.03033 15.8316C4.33521 15.5465 2.76314 15.1048 1.48005 14.5666C-0.253786 13.8398 -0.169445 11.43 1.47867 10.7283L25.1219 0.664191Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+              <a target="_blank" href="#" class="join__social-item">
+                <span>x.com</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="33"
+                  viewBox="0 0 32 33"
+                  fill="none"
+                >
+                  <path
+                    d="M24.6537 3H29.0643L19.428 14.0146L30.765 29H21.8886L14.9371 19.9102L6.98115 29H2.56811L12.8756 17.2183L2 3.0012L11.1017 3.0012L17.3857 11.3095L24.6537 3ZM23.1063 26.3608H25.5502L9.77375 5.50136H7.15134L23.1063 26.3608Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+              <a target="_blank" href="#" class="join__social-item">
+                <span>Instagram</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="33"
+                  viewBox="0 0 32 33"
+                  fill="none"
+                >
+                  <path
+                    d="M10.54 3H21.46C25.62 3 29 6.38 29 10.54V21.46C29 23.4597 28.2056 25.3776 26.7916 26.7916C25.3776 28.2056 23.4597 29 21.46 29H10.54C6.38 29 3 25.62 3 21.46V10.54C3 8.54027 3.79439 6.62244 5.20842 5.20842C6.62244 3.79439 8.54027 3 10.54 3ZM10.28 5.6C9.03879 5.6 7.84841 6.09307 6.97074 6.97074C6.09307 7.84841 5.6 9.03879 5.6 10.28V21.72C5.6 24.307 7.693 26.4 10.28 26.4H21.72C22.9612 26.4 24.1516 25.9069 25.0293 25.0293C25.9069 24.1516 26.4 22.9612 26.4 21.72V10.28C26.4 7.693 24.307 5.6 21.72 5.6H10.28ZM22.825 7.55C23.256 7.55 23.6693 7.7212 23.974 8.02595C24.2788 8.3307 24.45 8.74402 24.45 9.175C24.45 9.60598 24.2788 10.0193 23.974 10.324C23.6693 10.6288 23.256 10.8 22.825 10.8C22.394 10.8 21.9807 10.6288 21.6759 10.324C21.3712 10.0193 21.2 9.60598 21.2 9.175C21.2 8.74402 21.3712 8.3307 21.6759 8.02595C21.9807 7.7212 22.394 7.55 22.825 7.55ZM16 9.5C17.7239 9.5 19.3772 10.1848 20.5962 11.4038C21.8152 12.6228 22.5 14.2761 22.5 16C22.5 17.7239 21.8152 19.3772 20.5962 20.5962C19.3772 21.8152 17.7239 22.5 16 22.5C14.2761 22.5 12.6228 21.8152 11.4038 20.5962C10.1848 19.3772 9.5 17.7239 9.5 16C9.5 14.2761 10.1848 12.6228 11.4038 11.4038C12.6228 10.1848 14.2761 9.5 16 9.5ZM16 12.1C14.9657 12.1 13.9737 12.5109 13.2423 13.2423C12.5109 13.9737 12.1 14.9657 12.1 16C12.1 17.0343 12.5109 18.0263 13.2423 18.7577C13.9737 19.4891 14.9657 19.9 16 19.9C17.0343 19.9 18.0263 19.4891 18.7577 18.7577C19.4891 18.0263 19.9 17.0343 19.9 16C19.9 14.9657 19.4891 13.9737 18.7577 13.2423C18.0263 12.5109 17.0343 12.1 16 12.1Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+              <a target="_blank" href="#" class="join__social-item">
+                <span>TikTok</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="32"
+                  height="33"
+                  viewBox="0 0 32 33"
+                  fill="none"
+                >
+                  <path
+                    d="M22.9689 7.07333C21.9815 5.94612 21.4374 4.49851 21.4378 3H16.9744V20.9111C16.94 21.8804 16.5308 22.7985 15.833 23.472C15.1352 24.1456 14.2032 24.5221 13.2333 24.5222C11.1822 24.5222 9.47778 22.8467 9.47778 20.7667C9.47778 18.2822 11.8756 16.4189 14.3456 17.1844V12.62C9.36222 11.9556 5 15.8267 5 20.7667C5 25.5767 8.98667 29 13.2189 29C17.7544 29 21.4378 25.3167 21.4378 20.7667V11.6811C23.2477 12.9809 25.4206 13.6783 27.6489 13.6744V9.21111C27.6489 9.21111 24.9333 9.34111 22.9689 7.07333Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+            </div>
+            <div class="join__body">
+              <h2 class="join__title">
+                <p>join</p>
+                <p>the</p>
+                <p>team</p>
+              </h2>
+              <div class="join__image">
+                <img src="img/join/01.png" alt="Image" />
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer__container">
+          <div class="footer__copy">2024 © ALL RIGHTS RESERVED</div>
+          <ul class="footer__menu">
+            <li class="footer__menu-item">
+              <a
+                href="#"
+                data-goto=".about"
+                data-goto-top="40"
+                class="footer__menu-link"
+                ><span>About</span></a
+              >
+            </li>
+            <li class="footer__menu-item">/</li>
+            <li class="footer__menu-item">
+              <a
+                href="#"
+                data-goto=".how"
+                data-goto-top="40"
+                class="footer__menu-link"
+                ><span>How to buy</span></a
+              >
+            </li>
+            <li class="footer__menu-item">/</li>
+            <li class="footer__menu-item">
+              <a
+                href="#"
+                data-goto=".tokenomics"
+                data-goto-top="40"
+                class="footer__menu-link"
+                ><span>Tokenomics</span></a
+              >
+            </li>
+            <li class="footer__menu-item">/</li>
+            <li class="footer__menu-item">
+              <a
+                href="#"
+                data-goto=".join"
+                data-goto-top="40"
+                class="footer__menu-link"
+                ><span>Contact</span></a
+              >
+            </li>
+          </ul>
+          <a
+            target="_blank"
+            href="https://t.me/osnovoco"
+            class="footer__osnovo"
+          >
+            <span>Designed by</span>
+            <img src="img/osnovo.svg" alt="Logo" />
+          </a>
+        </div>
+      </footer>
+    </div>
+    <script src="js/app.min.js?_v=20241007112401"></script>
+    <script src="js/demo.js"></script>
+  </body>
+</html>
